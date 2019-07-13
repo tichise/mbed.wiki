@@ -2,4 +2,4 @@
 - [mbed-cliの使い方](https://github.com/tichise/mbed/issues/4)
 - [mbed 5について](https://github.com/tichise/mbed/issues/5)
 - [LPC1768のファームウェアをアップデートする](https://github.com/tichise/mbed/issues/8)
-- [マルチスレッドで動かすe](https://github.com/tichise/omicro-private/issues/29)
+- [マルチスレッドで動かす](https://github.com/tichise/omicro-private/issues/29)
